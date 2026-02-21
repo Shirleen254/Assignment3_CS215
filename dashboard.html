@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Gaming Center - Gaming Board</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <div class="dashboard-header">
+        <button class="header-btn" id="btn-dashboard">Dashboard</button>
+        <h1>Gaming Centre</h1>
+        <button class="header-btn" id="btn-signout">Sign-out</button>
+    </div>
+
+    <div class="container">
+        <div class="gamingBoard-wrapper">
+            <div class="dashboard-title">
+                <h2>Gaming Board</h2>
+            </div>
+
+            <div class="profile-card gaming-grid">
+
+                <div id="ticTacToe" class="game-selector">
+                    <a href="./ticTacToeLink">
+                        <img src="./images/tic_tac_toe.png" alt="Tic Tac Toe" class="game-selector-image-size" />
+                    </a>
+                </div>
+
+                <div id="coinFlip" class="game-selector">
+                    <a href="./coinFlipLink">
+                        <img src="./images/coin_flip.png" alt="Coin Flip" class="game-selector-image-size" />
+                    </a>
+                </div>
+
+                <div id="chess" class="game-selector">
+                    <a href="./chessLink">
+                        <img src="./images/chess.png" alt="Chess" class="game-selector-image-size" />
+                    </a>
+                </div>
+
+                <div id="checkers" class="game-selector">
+                    <a href="./checkersLink">
+                        <img src="./images/checkers.png" alt="Checkers" class="game-selector-image-size" />
+                    </a>
+                </div>
+
+                <button type="button" class="sign-in-btn" id="btn-userinfo">User Info</button>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/navigation.js"></script>
+</body>
+
+</html>

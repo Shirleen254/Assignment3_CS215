@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Gaming Centre - Game History</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="dashboard-header">
+        <button class="header-btn" id="btn-dashboard">Dashboard</button>
+        <h1>Gaming Centre</h1>
+        <button class="header-btn" id="btn-signout">Sign Out</button>
+    </div>
+
+    <div class="container">
+        <div class="history-wrapper">
+            <div class="history-header">
+                <h2>Game History</h2>
+            </div>
+
+            <div class="stats-card">
+                <div class="stats-grid">
+                    <div class="stat-box wins">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Wins</div>
+                    </div>
+                    <div class="stat-box losses">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Losses</div>
+                    </div>
+                    <div class="stat-box draws">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Draws</div>
+                    </div>
+                    <div class="stat-box abandons">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Abandons</div>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Game</th>
+                                <th>Opponent</th>
+                                <th>Outcome</th>
+                                <th>Date Played</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Tic-Tac-Toe</td>
+                                <td>Player123</td>
+                                <td><span class="outcome-badge win">Win</span></td>
+                                <td>Jan 14, 2026, 03:30 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Chess</td>
+                                <td>GrandMaster42</td>
+                                <td><span class="outcome-badge loss">Loss</span></td>
+                                <td>Jan 13, 2026, 07:15 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Coin Flip</td>
+                                <td>RedPlayer99</td>
+                                <td><span class="outcome-badge win">Win</span></td>
+                                <td>Jan 13, 2026, 02:45 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Checkers</td>
+                                <td>KingMe88</td>
+                                <td><span class="outcome-badge draw">Draw</span></td>
+                                <td>Jan 12, 2026, 09:20 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Tic-Tac-Toe</td>
+                                <td>XOPlayer</td>
+                                <td><span class="outcome-badge loss">Loss</span></td>
+                                <td>Jan 12, 2026, 04:10 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Chess</td>
+                                <td>Checkmate77</td>
+                                <td><span class="outcome-badge abandon">Abandon</span></td>
+                                <td>Jan 11, 2026, 11:30 AM</td>
+                            </tr>
+                            <tr>
+                                <td>Coin Flip</td>
+                                <td>NavyCommander</td>
+                                <td><span class="outcome-badge win">Win</span></td>
+                                <td>Jan 10, 2026, 08:45 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Checkers</td>
+                                <td>ColumnKing</td>
+                                <td><span class="outcome-badge draw">Draw</span></td>
+                                <td>Jan 10, 2026, 03:20 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Chess</td>
+                                <td>PawnStorm</td>
+                                <td><span class="outcome-badge loss">Loss</span></td>
+                                <td>Jan 9, 2026, 06:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Tic-Tac-Toe</td>
+                                <td>QuickWin</td>
+                                <td><span class="outcome-badge win">Win</span></td>
+                                <td>Jan 9, 2026, 01:15 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <button disabled="disabled">Previous</button>
+                    <button class="active">1</button>
+                    <button>Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scrips/navigation.js"></script>
+</body>
+
+</html>

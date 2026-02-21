@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Gaming Centre - User Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="dashboard-header">
+        <button class="header-btn" id="btn-dashboard">Dashboard</button>
+        <h1>Gaming Centre</h1>
+        <button class="header-btn" id="btn-signout">Sign Out</button>
+    </div>
+
+    <div class="container">
+        <div class="dashboard-wrapper">
+            <div class="dashboard-title">
+                <h2>User Dashboard</h2>
+            </div>
+
+            <div class="profile-card">
+                <div class="avatar-section">
+                    <div class="avatar-circle">
+                        <img src="https://cdn.discordapp.com/attachments/979220256952299583/1465237652482691123/avatar-15.png?ex=69786067&amp;is=69770ee7&amp;hm=337fee44150b5522d10989e5f0fcc08fd10f510cb7420caab994945eabdb1695&amp;"
+                            alt="Avatar" class="avatar-icon" />
+                        <label for="avatar-upload" class="camera-badge">
+                            <img src="https://cdn.discordapp.com/attachments/979220256952299583/1465228357158436907/camera-icon-21.png?ex=697857be&amp;is=6977063e&amp;hm=a6b2f7a6a439b8e396fe76037dd7452ccc37aa811f72780d50fdac67b8c4b208&amp;"
+                                alt="Upload" class="camera-icon" />
+                        </label>
+                    </div>
+                    <input type="file" id="avatar-upload" accept="image/*" />
+                    <a href="#" class="upload-link">Click to Upload Avatar</a>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="nickname-input">Nickname*</label>
+                    <input type="text" id="nickname-input" class="form-input" />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="dob-input">Date of Birth*</label>
+                    <input type="date" id="dob-input" class="form-input" />
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-primary" id="btn-save">Save Changes</button>
+                    <button class="btn btn-secondary" id="btn-history">Game History</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/validation.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+
+</html>
